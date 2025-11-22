@@ -1,0 +1,2 @@
+# Projet-IA-G-n-rative-Agents-Intelligents-Raisonnement-Avanc-Streamlit-CHEVALLIER-ELBOUHOUTI
+ L’objectif est de concevoir et développer une application interactive via Streamlit qui  utilise un ou plusieurs Agents LLM pour accomplir une tâche complexe.  Le cœur du projet repose sur la capacité de votre agent à raisonner (planifier, critiquer,  décider) avant d’agir, et à présenter le résultat via une interface utilisateur
